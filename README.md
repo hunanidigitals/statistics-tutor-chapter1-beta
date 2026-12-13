@@ -11,13 +11,12 @@ Mobile-friendly private beta for regression and correlation. It includes seven n
 
 ## Set up GitHub and Render
 
-This folder is its own Git repository. Connect it to a new private GitHub repository, then connect that repository to Render.
+This folder is already a Git repository with the first commit ready. The GitHub repository you created is **public**, so the source code can be read by anyone. It contains original solver code and the WhatsApp feedback link, but no textbook pages or exercise text. If you prefer to keep the source private, change the repository's visibility in GitHub settings before we push.
 
-1. Create a **private** GitHub repository named `statistics-tutor-chapter1-beta`. Keep it empty (do not add a README, license, or `.gitignore` on GitHub).
-2. Open Git CMD or PowerShell in this folder. Run the following, replacing `<your-github-username>` with the account that owns the new repository:
+1. Connect this folder to your repository and upload its first commit. In Git CMD or PowerShell opened in this folder, run:
 
    ```text
-   git remote add origin https://github.com/<your-github-username>/statistics-tutor-chapter1-beta.git
+   git remote add origin https://github.com/hunanidigitals/statistics-tutor-chapter1-beta.git
    git push -u origin main
    ```
 
