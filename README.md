@@ -11,27 +11,19 @@ Mobile-friendly private beta for regression and correlation. It includes seven n
 
 ## Set up GitHub and Render
 
-This folder is already a Git repository with the first commit ready. The GitHub repository you created is **public**, so the source code can be read by anyone. It contains original solver code and the WhatsApp feedback link, but no textbook pages or exercise text. If you prefer to keep the source private, change the repository's visibility in GitHub settings before we push.
+This folder is already connected to the private GitHub repository `hunanidigitals/statistics-tutor-chapter1-beta`. The repository contains original solver code and the WhatsApp feedback link, but no textbook pages or exercise text. Share the deployed beta URL and login only with your testers.
 
-1. Connect this folder to your repository and upload its first commit. In Git CMD or PowerShell opened in this folder, run:
-
-   ```text
-   git remote add origin https://github.com/hunanidigitals/statistics-tutor-chapter1-beta.git
-   git push -u origin main
-   ```
-
-   The first push may open Git Credential Manager so you can sign in to GitHub. You do not need to install Python packages or run a build command.
-3. Sign in to Render, choose **New → Web Service**, connect GitHub if prompted, and select `statistics-tutor-chapter1-beta`.
-4. Set these service values:
+1. Sign in to Render, choose **New → Web Service**, connect GitHub if prompted, and select `statistics-tutor-chapter1-beta`.
+2. Set these service values:
    - Name: `statistics-tutor-chapter1-beta`
    - Language: `Python 3`
    - Branch: `main`
    - Build command: leave blank
    - Start command: `python server.py`
    - Instance type: `Free`
-5. Before deploying, add environment variable `BETA_PASSWORD` with value `2188`. It must be entered in Render's Environment settings, never committed to GitHub.
-6. Deploy the service. When Render says it is live, open its `*.onrender.com` URL in Chrome on a phone. It should ask for username `student` and password `2188`.
-7. Send testers the link and credentials through WhatsApp. Future commits pushed to GitHub automatically redeploy the linked Render service.
+3. In Render's Environment settings, add the variable `BETA_PASSWORD` and enter the agreed beta password there. Keep the password out of GitHub.
+4. Deploy the service. When Render says it is live, open its `*.onrender.com` URL in Chrome on a phone. It should ask for username `student` and the beta password.
+5. Send testers the link and credentials through WhatsApp. Future commits pushed to GitHub automatically redeploy the linked Render service.
 
 ## Free service note
 
