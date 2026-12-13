@@ -4,7 +4,6 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 import base64
 import json
 import os
-from pathlib import Path
 
 from statistics_chapter1 import (
     coefficient_of_determination,
@@ -15,10 +14,10 @@ from statistics_chapter1 import (
     regression_y_on_x,
     spearman_correlation,
 )
+from api.index import PAGE_HTML
 
-ROOT = Path(__file__).parent
-BETA_USERNAME = "student"
-BETA_PASSWORD = os.environ.get("BETA_PASSWORD", "")
+BETA_USERNAME = os.environ.get("BETA_USERNAME") or os.environ.get("Username") or "student"
+BETA_PASSWORD = os.environ.get("BETA_PASSWORD") or os.environ.get("Password") or ""
 
 
 def solve(request):
@@ -69,7 +68,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.path not in ("/", "/index.html"):
             self.send_error(404)
             return
-        data = (ROOT / "index.html").read_bytes()
+        data = PAGE_HTML
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(data)))
