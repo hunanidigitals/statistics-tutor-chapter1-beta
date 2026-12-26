@@ -16,8 +16,8 @@ from statistics_chapter1 import (
 )
 from api.index import PAGE_HTML
 
-BETA_USERNAME = os.environ.get("BETA_USERNAME") or os.environ.get("Username") or "student"
-BETA_PASSWORD = os.environ.get("BETA_PASSWORD") or os.environ.get("Password") or ""
+BETA_USERNAME = os.environ.get("BETA_USERNAME") or "student"
+BETA_PASSWORD = os.environ.get("BETA_PASSWORD") or "2118"
 
 
 def solve(request):
