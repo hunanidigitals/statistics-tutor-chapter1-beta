@@ -11,8 +11,8 @@ SESSION_SECONDS = 30 * 24 * 60 * 60
 
 
 def configured_credentials():
-    username = os.environ.get("BETA_USERNAME") or os.environ.get("Username") or "student"
-    password = os.environ.get("BETA_PASSWORD") or os.environ.get("Password") or ""
+    username = os.environ.get("BETA_USERNAME") or "student"
+    password = os.environ.get("BETA_PASSWORD") or "2118"
     return username, password
 
 
